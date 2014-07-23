@@ -10,4 +10,6 @@ Uma dúvida que tive é, devo criar um milestone para cada uma das isssues ou um
 2. Criar Milestones Sprints Mensais e associar as issues a eles, etiquetando com as devidas etiquetas Kanban
 3. Realizar o projeto e reetiquetar as issues de acordo com seu andamento.
 
-Acho que vai ficar legal isso. O ato de escrever essa Wiki está fazendo fluir as ideias. 
+Acho que vai ficar legal isso. O ato de escrever essa Wiki está fazendo fluir as ideias. Vou escrevendo na ordem que aparecem, por isso, se estiver meio confuso, não liga não.
+
+As 19 issues já criadas estão sendo remarcadas com as labels: a fazer, planejada e prioridade normal.
