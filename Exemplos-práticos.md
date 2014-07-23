@@ -3,4 +3,11 @@ No segundo semestre de 2014 pretendo implementar este procedimento na prática, 
 ##[oxwall_pt-BR](https://github.com/tarcnux/oxwall_pt-BR)
 Rede social Oxwall, manutenção do Pacote de tradução para o português brasileiro.
 
-O projeto começa com 19 issues e o objetivo agora é kanbanizar este projeto.
+O projeto começa com 19 issues e o objetivo agora é "kanbaniza-lo". Criar as etiquetas (labels) de acordo com o método proposto, para facilitar mantive as mesmas cores, a ideia é padronizar as cores para que em todo projeto tenha uma ideia visual no que acontece. 
+
+Uma dúvida que tive é, devo criar um milestone para cada uma das isssues ou um Milestone sprint para as 19 propostas? Estou pensando comigo enquanto escrevo, também sou um cara sem tempo como você. Vou abrir uma issue lá de *estimativa de tempo*, analisar cada um dos 19 arquivos e estimar um tempo para cada um, assim depois devo criar uma sprint com duração de um mês e colocar lá as issues para que dê um mês, este é um jogo de **planning poker** solitário, ou seja, tá mais para um jogo de _paciência_ =D. É isso então que vai ser:
+1. Criar a resolver a issue de estimativa de tempo
+2. Criar Milestones Sprints Mensais e associar as issues a eles, etiquetando com as devidas etiquetas Kanban
+3. Realizar o projeto e reetiquetar as issues de acordo com seu andamento.
+
+Acho que vai ficar legal isso. O ato de escrever essa Wiki está fazendo fluir as ideias. 
