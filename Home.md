@@ -1,25 +1,33 @@
 #Como simular ou trabalhar no modo Scrum/Kanban utilizando o Github.
 ##Procedimentos
-Cada ISSUE (Github) é uma história (Scrum), algo a ser feito. E cada marco Milestone (Github) é um Sprint (Scrum).
+Cada issue (Github) é uma história (Scrum), algo a ser feito. E cada marco Milestone (Github) é uma Sprint (Scrum).
 
-O backlog (scrum) pode ser uma etiqueta Label (Github). 
+O backlog (scrum) tanto do produto quanto das sprints (scrum) são representados por milestones(Github). 
 
 Aqui é onde entra uma dificuldade visual para se trabalhar Kanban no Github, pois o certo seria separar em colunas e linhas de acordo com o **andamento** das atividades e suas **prioridades**, mas no Github temos apenas a separação por marcos "milestones" e etiquetas "labels". Assim definiremos colunas por etiquetas "labels" bem como definiremos as linhas de prioridades também por etiquetas.
 
-Assim é necessário "etiquetar" uma issue com mais de uma etiqueta, para dizer em que coluna está e qual é a prioridade da issue (ou história Scrum), sendo três prioridades típicas: **verde - normal, amarelo - média, vermelho - alta**. E as colunas mais comuns que definirei com cores quaisquer são: 
-* White Smoke (#f5f5f5) - planejada, 
-* Dodger Blue (#1e90ff) - nova história (não foi planejada, entrou durante o andamento do projeto), 
+Assim é necessário "etiquetar" uma issue (ou história Scrum) com mais de uma etiqueta, para dizer em que coluna está e qual é a sua prioridade, sendo três prioridades típicas: **verde - normal, amarelo - média, vermelho - alta**. E as **colunas** mais comuns que definirei com cores quaisquer são: 
+
 * Dark Khaki (#bdb76b) - a fazer (deve estar associada a um milestone Backlog da Sprint), 
 * Olive Drab (#6b8e23) - em progresso (o programador ao pegar uma issue deve retirar a etiqueta **a fazer** e substituir por esta), 
 * Deep Pink (#ff1493) - em teste (o testador ao pegar uma issue deve retirar a etiqueta **em progresso** e substituir por esta), 
 * Chartreuse (#7fff00) - feito (o programador ao pegar uma issue deve retirar a etiqueta **anterior** e substituir por esta), além de fechar a issue se já estiver "commitada" no branch master. 
 
-O nome dessas colunas em inglês seriam: **planned, new, to do, wip - work in progress, testing, done**. 
+O nome dessas colunas em inglês seriam: **to do, wip - work in progress, testing, done**. 
+
+Em um sistema Kanban o papel onde se escreve a história também tem uma cor, por enquanto, adotei duas cores apenas:
+
+* White Smoke (#f5f5f5) - planejada, 
+* Dodger Blue (#1e90ff) - nova não planejada (entrou durante o andamento do projeto).
+
+Assim uma _issue_ planejada também receberá a _label_ *planejada* e se durante o projeto surgirem novas então ganha a etiqueta *nova não planejada*.
 
 As prioridades são: 
 * Vermelho (#e11d21) - Prioridade Alta, 
 * Amarelo (#fbca04) - Prioridade Média, 
 * Verde (#009800)- Prioridade Normal.
+
+No sistema Kanban a prioridade indica a linha que vai cada uma das histórias, ou seja, prioridades altas vão em cima e prioridades baixas vão nas linhas de baixo. Lembre-se de visualizar o quadro Kanban mentalmente, colunas e linhas.
 
 ### Milestone Backlog do Produto
 Toda nova issue deve ser adicionada a este **milestone**, se quiser pode colocar uma data de previsão de término. Quando finalizar o backlog, o projeto estará concluído.
