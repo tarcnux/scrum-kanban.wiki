@@ -16,3 +16,4 @@ Acho que vai ficar legal isso. O ato de escrever essa Wiki está fazendo fluir a
 
 As 19 issues já criadas estão sendo remarcadas com as labels: a fazer, planejada e prioridade normal.
 
+19:23h Estou eu aqui novamente, agora fazendo o quadro _Kanban_ no Kanbanize e me fez pensar em **Abraham Lincoln** que disse "_Dê-me seis horas para derrubar uma árvore e passarei as quatro primeiras afiando o machado._" Estou eu aqui a afiar meu machadinho. O Kanbanize faz essa minha _gambiarra_ de Kanban no Github parecer brincadeira de criança.
