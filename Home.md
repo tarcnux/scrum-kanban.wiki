@@ -7,26 +7,26 @@ O backlog (scrum) pode ser uma etiqueta Label (Github).
 Aqui é onde entra uma dificuldade visual para se trabalhar Kanban no Github, pois o certo seria separar em colunas e linhas de acordo com o **andamento** das atividades e suas **prioridades**, mas no Github temos apenas a separação por marcos "milestones" e etiquetas "labels". Assim definiremos colunas por etiquetas "labels" bem como definiremos as linhas de prioridades também por etiquetas.
 
 Assim é necessário "etiquetar" uma issue com mais de uma etiqueta, para dizer em que coluna está e qual é a prioridade da issue (ou história Scrum), sendo três prioridades típicas: **verde - normal, amarelo - média, vermelho - alta**. E as colunas mais comuns que definirei com cores quaisquer são: 
-* White Smoke - planejada, 
-* Dodger Blue - nova história (não foi planejada, entrou durante o andamento do projeto), 
-* Dark Khaki - a fazer (deve estar associada a um milestone Backlog da Sprint), 
-* Olive Drab - em progresso (o programador ao pegar uma issue deve retirar a etiqueta **a fazer** e substituir por esta), 
-* Deep Pink - em teste (o testador ao pegar uma issue deve retirar a etiqueta **em progresso** e substituir por esta), 
-* Chartreuse - feito (o programador ao pegar uma issue deve retirar a etiqueta **anterior** e substituir por esta), além de fechar a issue se já estiver "commitada" no branch master. 
+* White Smoke (#f5f5f5) - planejada, 
+* Dodger Blue (#1e90ff) - nova história (não foi planejada, entrou durante o andamento do projeto), 
+* Dark Khaki (#bdb76b) - a fazer (deve estar associada a um milestone Backlog da Sprint), 
+* Olive Drab (#6b8e23) - em progresso (o programador ao pegar uma issue deve retirar a etiqueta **a fazer** e substituir por esta), 
+* Deep Pink (#ff1493) - em teste (o testador ao pegar uma issue deve retirar a etiqueta **em progresso** e substituir por esta), 
+* Chartreuse (#7fff00) - feito (o programador ao pegar uma issue deve retirar a etiqueta **anterior** e substituir por esta), além de fechar a issue se já estiver "commitada" no branch master. 
 
 O nome dessas colunas em inglês seriam: **planned, new, to do, wip - work in progress, testing, done**. 
 
 As prioridades são: 
-* Vermelho - Prioridade Alta, 
-* Amarelo - Prioridade Média, 
-* Verde - Prioridade Normal.
+* Vermelho (#e11d21) - Prioridade Alta, 
+* Amarelo (#fbca04) - Prioridade Média, 
+* Verde (#009800)- Prioridade Normal.
 
 ### Milestone Backlog do Produto
 Toda nova issue deve ser adicionada a este **milestone**, se quiser pode colocar uma data de previsão de término. Quando finalizar o backlog, o projeto estará concluído.
 
 Também deve-se criar uma **issue **chamada de "**Backlog do Produto**", isso mesmo, o mesmo nome. 
 
-Essa issue só será finalizada quando não houver mais nenhuma issue no backlog do produto e todas as demais issues estiverem como **prontas**. Isso porque, quando a issue mudar de milestone sair do **backlog do produto** e ir para o **backlog da sprint**, ainda assim restará a issue backlog do produto.
+Essa issue só será finalizada quando não houver mais nenhuma issue no backlog do produto e todas as demais issues estiverem como **prontas**. Isso porque, quando a issue mudar de milestone sair do **backlog do produto** e ir para o **backlog da sprint**, ainda assim restará a issue backlog do produto, indicando que o produto ainda não está pronto.
 
 ### Milestone Backlog da Sprint N
 > O Backlog da Sprint é um conjunto de itens do Backlog do Produto selecionados para a Sprint, juntamente com o plano para entregar o incremento do produto e atingir o objetivo da Sprint. O Backlog da Sprint é a previsão do Time de Desenvolvimento sobre qual funcionalidade estará no próximo incremento e sobre o trabalho necessário para entregar essa funcionalidade em um incremento “Pronto”. 
@@ -37,3 +37,5 @@ Essa definição é do Scrum Guide, mas para simplificar, essa será a sprint N 
 
 Gerar quantos Milestones com o nome de Backlog da Sprint "tal" desejar.
 Por exemplo: Backlog da Sprint Layout do Site. Backlog da Sprint criação do Banco de dados. Backlog da Sprint Gerenciador de usuários.
+
+Também criar uma issue chamada Backlog da Sprint N e só finalizá-la ao término da sprint.
