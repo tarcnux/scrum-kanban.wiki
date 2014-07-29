@@ -1,3 +1,5 @@
+# 18/07
+
 [Introdução ao Método Ágil Scrum em 10 minutos](http://www.youtube.com/watch?v=XU0llRltyFM)
 
 [Introdução ao Kanban em 5 minutos](http://www.youtube.com/watch?v=R8dYLbJiTUE)
@@ -8,3 +10,5 @@
 
 [Noção de como funciona um software de kanban](http://www.axosoft.com/#tour-)
 
+# 28/07
+[Desenvolvimento Ágil Scrum e Kanban com IceScrum](http://www.icescrum.org/en/)
