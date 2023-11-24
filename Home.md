@@ -8,24 +8,24 @@ Aqui é onde entra uma dificuldade visual para se trabalhar Kanban no Github, po
 
 Assim é necessário "etiquetar" uma issue (ou história Scrum) com mais de uma etiqueta, para dizer em que coluna está e qual é a sua prioridade, sendo três prioridades típicas: **verde - normal, amarelo - média, vermelho - alta**. E as **colunas** mais comuns que definirei com cores quaisquer são: 
 
-* Dark Khaki (#bdb76b) - a fazer (deve estar associada a um milestone Backlog da Sprint), 
-* Olive Drab (#6b8e23) - em progresso (o programador ao pegar uma issue deve retirar a etiqueta **a fazer** e substituir por esta), 
-* Deep Pink (#ff1493) - em teste (o testador ao pegar uma issue deve retirar a etiqueta **em progresso** e substituir por esta), 
-* Chartreuse (#7fff00) - feito (o programador ao pegar uma issue deve retirar a etiqueta **anterior** e substituir por esta), além de fechar a issue se já estiver "commitada" no branch master. 
+* ![#bdb76b](https://placehold.co/15x15/bdb76b/bdb76b.png) Dark Khaki (#bdb76b) - a fazer (deve estar associada a um milestone Backlog da Sprint), 
+* ![#6b8e23](https://placehold.co/15x15/6b8e23/6b8e23.png) Olive Drab (#6b8e23) - em progresso (o programador ao pegar uma issue deve retirar a etiqueta **a fazer** e substituir por esta), 
+* ![#ff1493](https://placehold.co/15x15/ff1493/ff1493.png) Deep Pink (#ff1493) - em teste (o testador ao pegar uma issue deve retirar a etiqueta **em progresso** e substituir por esta), 
+* ![#7fff00](https://placehold.co/15x15/7fff00/7fff00.png) Chartreuse (#7fff00) - feito (o programador ao pegar uma issue deve retirar a etiqueta **anterior** e substituir por esta), além de fechar a issue se já estiver "commitada" no branch master. 
 
 O nome dessas colunas em inglês seriam: **to do, wip - work in progress, testing, done**. 
 
 Em um sistema Kanban o papel onde se escreve a história também tem uma cor, por enquanto, adotei duas cores apenas:
 
-* White Smoke (#f5f5f5) - planejada, 
-* Dodger Blue (#1e90ff) - nova não planejada (entrou durante o andamento do projeto).
+* ![#f5f5f5](https://placehold.co/15x15/f5f5f5/f5f5f5.png) White Smoke (#f5f5f5) - planejada, 
+* ![#1e90ff](https://placehold.co/15x15/1e90ff/1e90ff.png) Dodger Blue (#1e90ff) - nova não planejada (entrou durante o andamento do projeto).
 
 Assim uma _issue_ planejada também receberá a _label_ *planejada* e se durante o projeto surgirem novas então ganha a etiqueta *nova não planejada*.
 
 As prioridades são: 
-* Vermelho (#e11d21) - Prioridade Alta, 
-* Amarelo (#fbca04) - Prioridade Média, 
-* Verde (#009800)- Prioridade Normal.
+* ![#e11d21](https://placehold.co/15x15/e11d21/e11d21.png) Vermelho (#e11d21) - Prioridade Alta, 
+* ![#fbca04](https://placehold.co/15x15/fbca04/fbca04.png) Amarelo (#fbca04) - Prioridade Média, 
+* ![#009800](https://placehold.co/15x15/009800/009800.png) Verde (#009800)- Prioridade Normal.
 
 No sistema Kanban a prioridade indica a linha que vai cada uma das histórias, ou seja, prioridades altas vão em cima e prioridades baixas vão nas linhas de baixo. Lembre-se de visualizar o quadro Kanban mentalmente, colunas e linhas.
 
